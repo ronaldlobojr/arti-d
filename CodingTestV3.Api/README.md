@@ -1,6 +1,6 @@
 # codingtestv3. Created in Net 8.0 // Visual Studio 2022
 
-Background
+Coding Test Background
 
 An existing and unused API has been discovered by the architect.  
 As part of a new project, you have been selected to complete this API and use it to work on the user stories identified.
@@ -13,10 +13,17 @@ Few suggestions are
 - Optionally deploy your application with build pipelines
 
 Like true agile teams, we prioritise and build our features in small iterations. 
+You are expected to commit your in changes in git and not submit your code any other way.
+
 The user stories build up to provide a richer experience with each adding some enhancements.
 We care a lot about clean design, clean code, good tests and continuous delivery practices. 
 
 Demonstrate your strengths in these aspects.
+
+
+# ===================================================================================
+# USER STORY START
+# ===================================================================================
 
 Background:
 There is substantial delay in loading the GetOrders endpoint slowing down work of the customer agents.
@@ -77,6 +84,14 @@ As a customer agent, only allowed users should be able to access these endpoints
 Acceptance Criteria:
 	1.  The endpoints should be restricted to specific ip addresses that are defined in the application 
 	or externally (e.g. Azure KeyVault / App Configuration)
+
+# ===================================================================================
+
+User Story 7:
+As a software developer, this application should be able to be deployed anywhere easily
+
+Acceptance Criteria:
+	1.  This application should have a Dockerfile which can be tested locally.
 
 # ===================================================================================
 
