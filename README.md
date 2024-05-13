@@ -34,36 +34,39 @@ User Story 1:
 As a customer agent, I would like to be able to fetch the Orders quickly.
 
 Acceptance Criteria:
-	1. Fix the GetOrders endpoint so it will load quickly. The method is up to the developer's discretion.
-	2. Fix the GetById endpoint so it will load quickly. The method is up to the developer's discretion.
-
+	1. Fix the GetOrders endpoint so it will load quickly. 
+	   The method is up to the developer's discretion.
+	2. Fix the GetById endpoint so it will load quickly. 
+	   The method is up to the developer's discretion.
+	
 # ===================================================================================
 
 User Story 2:
+As a customer agent, I should be able to delete any order in the list
+
+Acceptance Criteria:
+	1.  Create a new DeleteById endpoint in order to allow the user to delete orders.
+
+# ===================================================================================
+
+User Story 3:
 As a customer agent, I would like all my changes to persist even if the application restarts
 
 Acceptance Criteria:
-	1. The data should be transferred from CSV to a database.
+	1. Using the CSVs, the data should be converted to a local database.
 
 
 # ===================================================================================
 # BELOW ARE OPTIONAL USER STORIES
 # ===================================================================================
 
-User Story 3:
+User Story 4:
 As a customer agent, I should be able to visualise the table a UI
 
 Acceptance Criteria:
 	1.  Create an interface for the data using a framework. e.g. angular
-	2.  An order should be selected and displayed with all its products and the TOTAL purchase price
-
-# ===================================================================================
-
-User Story 4:
-As a customer agent, I should be able to delete any order in the list
-
-Acceptance Criteria:
-	1.  Create a new DeleteById endpoint in order to allow the user to delete orders.
+	2.  When an order detail is viewed, it should show all product purchases inside 
+	    the order and the TOTAL purchase price
 
 # ===================================================================================
 
@@ -82,8 +85,9 @@ User Story 6:
 As a customer agent, only allowed users should be able to access these endpoints
 
 Acceptance Criteria:
-	1.  The endpoints should be restricted to specific ip addresses that are defined in the application 
-	or externally (e.g. Azure KeyVault / App Configuration)
+	1.  The endpoints should be restricted to specific ip addresses 
+	that are defined in the application or externally 
+	(e.g. Azure KeyVault / App Configuration)
 
 # ===================================================================================
 
