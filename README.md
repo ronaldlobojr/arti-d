@@ -62,15 +62,23 @@ As a customer agent, I would like all my changes to persist even if the applicat
 ### =============================================
 
 ### User Story 4:
-As a customer agent, I should be able to visualise the table a UI
+As a developer, I shoud see the functions pass a test
 
 #### Acceptance Criteria:
-1.  Create an interface for the data using a framework. e.g. angular
-2.  When an order detail is viewed, it should show all product purchases inside the order and the TOTAL purchase price
+1.  Create a Unit Test for the GetOrderById service
 
 ### =============================================
 
 ### User Story 5:
+As a customer agent, I should be able to visualise the table a UI
+
+#### Acceptance Criteria:
+1.  Create a user interface for the data using a framework. e.g. angular
+2.  When an order detail is viewed, it should show all product purchases inside the order and the TOTAL purchase price
+
+### =============================================
+
+### User Story 6:
 As a customer agent, I should be able to update the selected order.
 
 #### Acceptance Criteria:
@@ -81,16 +89,15 @@ As a customer agent, I should be able to update the selected order.
 
 ### =============================================
 
-### User Story 6:
+### User Story 7:
 As a customer agent, only allowed users should be able to access these endpoints
 
 #### Acceptance Criteria:
-1.  The endpoints should be restricted to specific ip addresses that are defined in the application or externally 
-(e.g. Azure KeyVault / App Configuration)
+1.  The endpoints should be restricted to specific ip addresses that are defined in the application (appsettings.json) or externally (e.g. Azure KeyVault / App Configuration)
 
 ### =============================================
 
-### User Story 7:
+### User Story 8:
 As a software developer, this application should be able to be deployed anywhere easily
 
 #### Acceptance Criteria:
