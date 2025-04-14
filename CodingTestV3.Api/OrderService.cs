@@ -7,7 +7,7 @@ namespace CodingTestV3.Api;
 
 public class OrderService
 {
-    public List<Order> GetAllOrders()
+    public List<Order> GetOrders()
     {
         var csvConfig = new CsvConfiguration(CultureInfo.CurrentCulture)
         {
@@ -60,7 +60,7 @@ public class OrderService
 
     public Order GetOrderById(long id)
     {
-        var allOrders = GetAllOrders();
-        return allOrders.Where(a => a.Id == id).First();
+        var orders = GetOrders();
+        return orders.Where(a => a.Id == id).First();
     }
 }

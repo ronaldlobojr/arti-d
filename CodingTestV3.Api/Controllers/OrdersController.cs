@@ -12,7 +12,7 @@ public class OrdersController : ControllerBase
     public string Get()
     {
         var orderService = new OrderService();
-        return JsonConvert.SerializeObject(orderService.GetAllOrders());
+        return JsonConvert.SerializeObject(orderService.GetOrders());
     }
 
     [HttpGet("GetById/{id}", Name = "GetById")]
