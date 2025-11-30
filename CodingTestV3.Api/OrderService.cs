@@ -17,8 +17,8 @@ public class OrderService
             Delimiter = ",",
         };
 
-        var csvData = Directory.GetCurrentDirectory() + "\\bin\\Debug\\net8.0\\Data\\CSVData.csv";
-        var csvOrderData = Directory.GetCurrentDirectory() + "\\bin\\Debug\\net8.0\\Data\\CSVProductData.csv";
+        var csvData = Directory.GetCurrentDirectory() + "\\Data\\CSVData.csv";
+        var csvOrderData = Directory.GetCurrentDirectory() + "\\Data\\CSVProductData.csv";
 
         var allProducts = new List<Product>();
         var allOrders = new List<Order>();
